@@ -70,7 +70,7 @@ Currently leading engineering at **Lazo**, studying **Management Information Sys
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mr-Imran&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies"/>
+  <img src="https://trophy.ryglcloud.net/?username=mr-Imran&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies"/>
 </div>
 
 ---
