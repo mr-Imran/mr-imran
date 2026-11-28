@@ -87,7 +87,7 @@ Currently leading engineering at **Lazo**, studying **Management Information Sys
 
 <div align="center">
 
-  [![Profile views](https://visitcount.itsvg.in/api?id=mr-imran&label=Profile%20Views&pretty=true)](https://www.imrann.my.id)
+  [![Profile views](https://komarev.com/ghpvc/?username=mr-Imran&label=Profile%20views&color=c9a227&style=flat)](https://www.imrann.my.id)
 
   <sub>End credit · Built for the people who scroll past the trailer.</sub>
 
