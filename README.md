@@ -7,7 +7,7 @@
   **Mohammad Nizam Uddin Imran**  
   Full Stack Developer & Tech Lead @ [Lazo](https://github.com/mr-Imran) · BBA MIS @ DIU · Dhaka
 
-  [Portfolio](https://www.imrann.my.id) · [LinkedIn](https://linkedin.com/in/nizamuddinimran) · [Email](mailto:nu.imran.2000.bd@gmail.com)
+  [Portfolio](https://www.imrann.my.id) · [LinkedIn](https://www.linkedin.com/in/mohammadnizamuddinimran/) · [Email](mailto:nu.imran.2000.bd@gmail.com)
 
 </div>
 
@@ -78,9 +78,9 @@ Currently leading engineering at **Lazo**, studying **Management Information Sys
 ## Credits
 
 <p align="center">
-  <a href="https://facebook.com/n.u.imran.bd"><img src="https://img.shields.io/badge/Facebook-111111?style=for-the-badge&logo=facebook&logoColor=%231877F2" alt="Facebook"/></a>
+  <a href="https://www.facebook.com/mohammadnizamuddinimran/"><img src="https://img.shields.io/badge/Facebook-111111?style=for-the-badge&logo=facebook&logoColor=%231877F2" alt="Facebook"/></a>
   <a href="https://instagram.com/n.u.imran"><img src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=%23E4405F" alt="Instagram"/></a>
-  <a href="https://linkedin.com/in/nizamuddinimran"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=%230A66C2" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/mohammadnizamuddinimran/"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=%230A66C2" alt="LinkedIn"/></a>
   <a href="https://stackoverflow.com/users/10974198"><img src="https://img.shields.io/badge/Stack_Overflow-111111?style=for-the-badge&logo=stackoverflow&logoColor=%23F58025" alt="Stack Overflow"/></a>
   <a href="https://www.imrann.my.id"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=%23C9A227" alt="Portfolio"/></a>
 </p>
