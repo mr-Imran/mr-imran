@@ -1,18 +1,94 @@
+<div align="center">
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/n.u.imran.bd) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/n.u.imran) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nizamuddinimran) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/10974198) 
+  <img src="./assets/banner.svg" alt="Imran — Full Stack · MIS" width="100%" />
 
-# 💻 Tech Stack:
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![DaisyUI](https://img.shields.io/badge/daisyui-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mr-Imran&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=mr-Imran&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mr-Imran&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+  <br/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=mr-Imran&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+  **Mohammad Nizam Uddin Imran**  
+  Full Stack Developer & Tech Lead @ [Lazo](https://github.com/mr-Imran) · BBA MIS @ DIU · Dhaka
+
+  [Portfolio](https://www.imrann.my.id) · [LinkedIn](https://linkedin.com/in/nizamuddinimran) · [Email](mailto:nu.imran.2000.bd@gmail.com)
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=mr-imran&label=Profile%20Views&pretty=true)](https://imrann.my.id)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## The Plot
+
+I build where business meets code — shipping full-stack products, academic platforms, and agent skills with the same discipline as a title card: clear intent, sharp craft, no wasted frames.
+
+Currently leading engineering at **Lazo**, studying **Management Information Systems** at Daffodil International University, and open to opportunities that need someone who can think in both spreadsheets and systems.
+
+> Prefer the long cut? → **[imrann.my.id](https://www.imrann.my.id)**
+
+---
+
+## Now Showing
+
+| Scene | Genre | Watch |
+| :---: | :---: | :---: |
+| **[Al-Zehra](https://al-zehra.com/)** | Custom business site (Dubai) | [Live](https://al-zehra.com/) |
+| **[Vibe Coding Website Builder](https://github.com/mr-Imran/vibe-coding-website-builder)** | AI agent skill | [Site](https://mr-imran.github.io/vibe-coding-website-builder/) · [Repo](https://github.com/mr-Imran/vibe-coding-website-builder) |
+| **[DIU BBA Archive](https://www.bba-archive.com/)** | Academic platform | [Live](https://www.bba-archive.com/) |
+| **[launch-kit](https://github.com/mr-Imran/launch-kit)** | Repo launch agent skill | [Repo](https://github.com/mr-Imran/launch-kit) |
+| **[GhostReply](https://github.com/NizCore/GhostReply)** | AI Chrome extension | [Repo](https://github.com/NizCore/GhostReply) |
+| **[Secret City Battleground](https://youtu.be/iUIaHpCQIUI)** | FiveM PvP server | [Trailer](https://youtu.be/iUIaHpCQIUI) |
+
+---
+
+## Toolkit
+
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=%233178C6" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=%2361DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=node.js&logoColor=%23339933" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=%23ffdd54" alt="Python"/>
+  <img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=%234479A1" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Firebase-111111?style=for-the-badge&logo=firebase&logoColor=%23FFCA28" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=%23F05033" alt="Git"/>
+  <img src="https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=%23F24E1E" alt="Figma"/>
+</p>
+
+---
+
+## On Set
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mr-Imran&theme=radical&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mr-Imran&theme=radical&hide_border=true&layout=compact&include_all_commits=true&count_private=true" alt="Top languages"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=mr-Imran&theme=radical&hide_border=true" alt="GitHub streak"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=mr-Imran&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=7" alt="GitHub trophies"/>
+</div>
+
+---
+
+## Credits
+
+<p align="center">
+  <a href="https://facebook.com/n.u.imran.bd"><img src="https://img.shields.io/badge/Facebook-111111?style=for-the-badge&logo=facebook&logoColor=%231877F2" alt="Facebook"/></a>
+  <a href="https://instagram.com/n.u.imran"><img src="https://img.shields.io/badge/Instagram-111111?style=for-the-badge&logo=instagram&logoColor=%23E4405F" alt="Instagram"/></a>
+  <a href="https://linkedin.com/in/nizamuddinimran"><img src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=%230A66C2" alt="LinkedIn"/></a>
+  <a href="https://stackoverflow.com/users/10974198"><img src="https://img.shields.io/badge/Stack_Overflow-111111?style=for-the-badge&logo=stackoverflow&logoColor=%23F58025" alt="Stack Overflow"/></a>
+  <a href="https://www.imrann.my.id"><img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=%23C9A227" alt="Portfolio"/></a>
+</p>
+
+<div align="center">
+
+  [![Profile views](https://visitcount.itsvg.in/api?id=mr-imran&label=Profile%20Views&pretty=true)](https://www.imrann.my.id)
+
+  <sub>End credit · Built for the people who scroll past the trailer.</sub>
+
+</div>
